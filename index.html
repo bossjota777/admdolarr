@@ -1,0 +1,567 @@
+
+<html lang="pt-br"><head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta property="og:image" content="">
+    <link rel="icon" href="images/sm-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!--CSS-->
+    <link href="css/app.css" rel="stylesheet" type="text/css">
+    <link href="css/splide.min.css" rel="stylesheet" type="text/css">
+    <meta name="Comunidade - Samia Marsili">
+    <title>Comunidade - Samia Marsili</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!--CSS-->
+    <link href="css/app.css" rel="stylesheet" type="text/css">
+    <link href="css/splide.min.css" rel="stylesheet" type="text/css">
+    <meta name="Administração do Lar - Samia Marsili">
+    <title>Administração do Lar - Samia Marsili</title>
+
+    <!-- Meta Pixel Code -->
+    <script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "https://connect.facebook.net/en_US/fbevents.js"
+      );
+      fbq("init", "387041248925811");
+      fbq("track", "PageView");
+      fbq("trackCustom", "[ADL] Pag Vendas");
+    </script>
+    <noscript><img
+        height="1"
+        width="1"
+        style="display: none"
+        src="https://www.facebook.com/tr?id=387041248925811&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=AW-382759340"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "AW-382759340");
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=AW-382759340"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "AW-382759340");
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-DGXEKM6889"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-DGXEKM6889");
+    </script>
+  </head>
+
+  <body class="page-adm-do-lar">
+    <script>
+      function hrefIniciaComHash(href) {
+        return href.charAt(0) === "#";
+      }
+
+      // Função para obter os parâmetros da URL atual
+      function obterParametrosDaURL() {
+        return window.location.search;
+      }
+
+      var links = document.getElementsByTagName("a");
+      var parametros = obterParametrosDaURL();
+
+      // Iterar sobre todos os links
+      for (var i = 0; i < links.length; i++) {
+        var link = links[i];
+        var href = link.getAttribute("href");
+
+        // Verificar se o href não inicia com #
+        if (href && !hrefIniciaComHash(href)) {
+          // Verificar se o link já tem parâmetros
+          if (href.indexOf("?") !== -1) {
+            link.setAttribute("href", href + "&" + parametros.substring(1));
+          } else {
+            link.setAttribute("href", href + parametros);
+          }
+        }
+      }
+    </script>
+
+    <header id="header-vendas">
+      <div class="container py-lg-5 pt-5">
+        <div class="d-flex justify-content-center">
+          <img src="images/logo-white.png" width="181" height="52.41" alt="logo administração do lar" class="img-fluid mb-lg-4">
+        </div>
+        <h1 class="mt-4 text-uppercase text-center">
+          Aprenda a ter uma casa organizada, <br class="d-none d-lg-block">
+          uma rotina estabelecida e tempo <br class="d-none d-lg-block">
+          para estar com a família
+        </h1>
+        <p class="text-center my-4">
+          Um curso voltado para a prática dos cuidados com a sua casa, desde
+          <br class="d-none d-lg-block">
+          a organização financeira até o ordenamento da rotina da sua família,
+          <br class="d-none d-lg-block">
+          com uma oferta exclusiva + <strong><u>bônus exclusivo!</u></strong>
+        </p>
+        <div class="d-flex justify-content-center pb-5 pb-lg-0">
+          <a href="#section-5" class="btn-pink p-4">
+            QUERO ME INSCREVER AGORA
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section id="section-1">
+      <div class="container py-5">
+        <div class="row mt-lg-5">
+          <div class="col-lg-6">
+            <h2>
+              É possível ter tempo para cuidar do Lar com calma, ordem e
+              alegria!
+            </h2>
+            <p class="mt-4">
+              Quando eu me casei com o Italo, há 14 anos, comecei a ministrar
+              cursos sobre administração do lar para algumas amigas. Algumas
+              eram recém-casadas, outras já tinham muito mais “estrada”.
+            </p>
+            <p>
+              Uma das minhas alunas, inclusive, foi minha mãe! E, depois de mais
+              de uma década, decidi retomar esse curso.
+            </p>
+            <p>
+              O “Administração do Lar” é mais que um sonho. É mais que uma
+              memória da Samia recém-casada.
+              <strong>Ele é o resultado de um profundo desejo do meu coração para
+                você: que a sua casa seja um lugar de aconchego.</strong>
+            </p>
+          </div>
+          <div class="col-lg-6 d-flex justify-content-center">
+            <img src="images/pic-samia-1.webp" width="547" height="400" class="img-fluid" alt="Samia">
+          </div>
+          <div class="push-down"></div>
+          <div class="col-lg-6 d-flex justify-content-center order-lg-1 order-2">
+            <img src="images/pic-samia-2.webp" width="547" height="400" class="img-fluid" alt="Samia">
+          </div>
+          <div class="col-lg-6 order-lg-2 order-1">
+            <p class="mt-3 mt-lg-5">
+              Que, ao abrir as portas do seu lar, os sentimentos que brotem no
+              seu peito sejam de
+              <strong>serviço e amor por aqueles que moram com você</strong>. E
+              não de pesar e ansiedade porque a casa foi reduzida a um
+              “checklist”.
+            </p>
+            <p>
+              Eu quero que você perceba que é completamente possível dar conta
+              de todas as demandas da casa, mantê-la organizada e ter tempo com
+              sua família.
+            </p>
+            <p>
+              É possível ser mais, é possível doar-se mais. É possível amar
+              mais. É esse o caminho que eu quero te apresentar aqui.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-2">
+      <div class="container py-5">
+        <h1 class="text-center">
+          É esse o conteúdo que eu <br>
+          quero que você aprenda:
+        </h1>
+        <h4 class="mt-5">Você está aqui!</h4>
+        <h6 class="mb-5">
+          Querendo aprender sobre a Administração <br>
+          do Lar. Sem tempo, achando que “não dá <br>
+          conta de tudo”, sem entender como viver <br>
+          bem a sua rotina doméstica.
+        </h6>
+        <div class="d-flex justify-content-center">
+          <img src="images/text-line-divisor.webp" alt="Fluxograma" class="d-none d-lg-block">
+          <img src="images/text-line-divisor-mobile.webp" alt="Fluxograma" class="d-lg-none">
+        </div>
+        <h4 class="text-center mt-5">
+          No final do curso, você <br class="d-lg-none">
+          estará aqui.
+        </h4>
+        <h6 class="text-center mt-3">
+          Saberá como organizar seu tempo, suas funções e
+          <br class="d-none d-lg-block">
+          as mais diversas tarefas da casa para “dar conta”
+          <br class="d-none d-lg-block">
+          de tudo e ainda ter tempo com a família.
+        </h6>
+        <!-- <div class="d-flex justify-content-center mt-5">
+        <a href="#price" class=" btn-pink p-4">
+          QUERO ME INSCREVER AGORA
+        </a>
+      </div> -->
+      </div>
+    </section>
+
+    <section id="section-3">
+      <div class="container py-5">
+        <h1 class="text-center mb-5">
+          Especialmente nessa nova oportunidade,
+          <br class="d-none d-lg-block">
+          preparei um preço especial.
+        </h1>
+        <div class="d-flex justify-content-center">
+          <div class="card-white p-3" style="height: 350px">
+            <h4 class="text-center mt-4">Nessa oferta exclusiva:</h4>
+            <h3 class="text-center mt-4 py-3">
+              <span class="price">R$ 497</span>,00
+            </h3>
+            <h6 class="text-center text-grafite mt-3">
+              À vista
+            </h6>
+            <div class="d-flex justify-content-center mt-4">
+              <a href="#price" class="btn-pink p-4">
+                QUERO ME INSCREVER AGORA
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-4-vendas">
+      <div class="container py-5">
+        <h1 class="text-center">
+          Os BÔNUS ainda não <br class="d-none d-lg-block">
+          acabaram…quem comprar o <br class="d-none d-lg-block">
+          curso ganha de presente:
+        </h1>
+        <div class="d-flex justify-content-center mb-4">
+          <img src="images/mockup-telas.png" alt="mockup telas" class="img-fluid">
+        </div>
+        <div class="row mt-5">
+          <div class="col-lg-4">
+            <p>
+              <span class="text-pink">Masterclass Virtudes do Lar com a Samia</span>
+              <br>
+              <br>
+              Aprenda quais as principais virtudes você precisa desenvolver para
+              conduzir bem sua casa.
+            </p>
+          </div>
+          <div class="col-lg-4">
+            <p>
+              <span class="text-pink">Plano semanal prático de <br>
+                cardápios</span>
+              <br>
+              <br>
+              Saiba exatamente como organizar as refeições da sua família
+              durante a semana.
+            </p>
+          </div>
+          <div class="col-lg-4">
+            <p>
+              <span class="text-pink">Plano semanal prático de Limpeza da casa</span>
+              <br>
+              <br>
+              Aprenda a organizar a limpeza da sua casa de maneira periódica e
+              construa esse hábito no seu lar.
+            </p>
+          </div>
+          <div class="col-lg-4 mt-5">
+            <p>
+              <span class="text-pink">Plano semanal prático de lavar e passar as roupas</span>
+              <br>
+              <br>
+              Aprenda a organizar, inclusive, a sua rotina de lavagem de roupas
+              e não fique sobrecarregada com as peças.
+            </p>
+          </div>
+          <div class="col-lg-4 mt-5">
+            <p>
+              <span class="text-pink">Planilha de gestão financeira da <br>
+                casa.</span>
+              <br>
+              <br>
+              Lide de maneira organizada e madura com as finanças do seu lar.
+            </p>
+          </div>
+          <div class="col-lg-4 mt-5">
+            <p>
+              <span class="text-pink">Guia de contratação e gestão de funcionárias.</span>
+              <br>
+              <br>
+              Aprenda o passo a passo para contratar e manter um bom
+              relacionamento com seus funcionários.
+            </p>
+          </div>
+        </div>
+        <h1 class="text-center my-5">
+          Quem vai se beneficiar com o <br>
+          curso “Administração do Lar”?
+        </h1>
+        <div id="splide" class="splide" aria-label="Splide Basic HTML Example">
+          <div class="splide__track">
+            <ul class="splide__list">
+              <li class="splide__slide">
+                <div class="card-pink p-3 pt-5">
+                  <h2>01</h2>
+                  <h6>
+                    Para mães que desejam entender os fundamentos de uma casa
+                    organizada de maneira prática
+                  </h6>
+                </div>
+              </li>
+              <li class="splide__slide">
+                <div class="card-pink p-3 pt-5">
+                  <h2>02</h2>
+                  <h6>
+                    Para mulheres que querem aprender a “dar conta” de todas as
+                    demandas da vida e do lar
+                  </h6>
+                </div>
+              </li>
+              <li class="splide__slide">
+                <div class="card-pink p-3 pt-5">
+                  <h2>03</h2>
+                  <h6>
+                    Para todas as mulheres que desejam aprender como cuidar da
+                    casa de maneira leve e prática
+                  </h6>
+                </div>
+              </li>
+              <li class="splide__slide">
+                <div class="card-pink p-3 pt-5">
+                  <h2>04</h2>
+                  <h6>
+                    Para mulheres que desejam entender os princípios que mantém
+                    uma casa: desde o financeiro até as rotinas de culinária e
+                    limpeza do lar
+                  </h6>
+                </div>
+              </li>
+            </ul>
+            <div class="splide__arrows"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-5">
+      <div class="container py-5">
+        <h1 class="text-center mb-5" id="price">
+          Recapitulando: o que <br>
+          você vai ganhar?
+        </h1>
+        <div class="d-flex justify-content-center">
+          <div class="card-white p-4 p-lg-3 pt-5">
+            <ul>
+              <li>Curso gravado com 35 aulas divididas em 7 módulos.</li>
+              <li class="py-3">Resumo e transcrição das aulas.</li>
+              <li>Áudio das aulas</li>
+              <li class="py-3">Curso Virtudes do Lar comigo!</li>
+              <li>Plano semanal prático de cardápios e receitas</li>
+              <li class="py-3">Plano semanal prático de Limpeza da casa.</li>
+              <li>Plano semanal prático de lavar e passar as roupas.</li>
+              <li class="py-3">Planilha de gestão financeira da casa.</li>
+              <li>Guia de contratação e gestão de funcionárias.</li>
+            </ul>
+            <!---
+          <h6 class="text-center mt-5">
+            <s>De R$ 1.997,00</s>
+          </h6>
+          ----->
+            <h3 class="text-center mt-4 py-3">
+               <span class="price">R$ 497</span>,00
+            </h3>
+            <h6 class="text-center mt-3">Á vista</h6>
+            <div class="d-flex justify-content-center mt-4 mb-4">
+              <a href="https://go.invictuspay.app.br/5tdsl9zoxf" class="btn-pink p-4">
+                QUERO ME INSCREVER AGORA
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-6">
+      <div class="container">
+        <div class="row mt-5 mb-5">
+          <div class="col-lg-6">
+            <img src="images/pic-samia-section-6.webp" alt="imagem Samia" class="img-fluid">
+          </div>
+          <div class="col-lg-6 push-down">
+            <h1>Prazer, eu me chamo Samia Marsili!</h1>
+            <p>
+              Sou casada há 14 anos com o Italo Marsili e sou mãe de sete
+              meninos. Além de ser formada em medicina e especialista em
+              pediatria, apesar de não exercer minha profissão.
+            </p>
+            <p>
+              Nos últimos anos, tenho dedicado um esforço consciente para ajudar
+              mães a serem, de fato, mães dos seus filhos. Compartilhando tudo
+              que aprendi com meus estudos e com a criação de sete crianças.
+            </p>
+            <p>
+              Agora, decidi falar um pouco mais sobre esse tópico tão
+              importante, e que carrega quase um espírito próprio: a
+              administração do lar. Como já falei lá em cima, esse é um projeto
+              que está ressurgindo depois de quase 12 anos, e eu não poderia
+              estar mais feliz por dividi-lo com você
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-accordion">
+      <div class="container">
+        <h1 class="text-center pt-5">Perguntas Frequentes</h1>
+        <div class="p-lg-5 p-4">
+          <div class="accordion accordion-flush" id="accordionFlushExample">
+            <div class="accordion-item my-3">
+              <h2 class="accordion-header" id="flush-headingOne">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+                  Por quanto tempo vou ter acesso ao “Administração do Lar”?
+                </button>
+              </h2>
+              <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">O seu acesso será de um ano.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item my-3">
+              <h2 class="accordion-header" id="flush-headingTwo">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                  Esse desconto exclusivo vai se manter?
+                </button>
+              </h2>
+              <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">
+                  Esse desconto é apenas para você que é aluna da Samia, e ele
+                  acabará em breve.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item my-3">
+              <h2 class="accordion-header" id="flush-headingThree">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                  E se eu não conseguir acompanhar as aulas?
+                </button>
+              </h2>
+              <div id="flush-collapseThree" class="accordion-collapse collapse" aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">
+                  Todas as aulas já estão gravadas e disponíveis para você. É
+                  possível assistí-las de qualquer lugar e em qualquer horário,
+                  por um ano.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item my-3">
+              <h2 class="accordion-header" id="flush-headingFour">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFour" aria-expanded="false" aria-controls="flush-collapseFour">
+                  As aulas serão entregues em uma plataforma específica?
+                </button>
+              </h2>
+              <div id="flush-collapseFour" class="accordion-collapse collapse" aria-labelledby="flush-headingFour" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">
+                  Sim. Você receberá o acesso pelo seu email assim que seu
+                  pagamento for confirmado.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item my-3">
+              <h2 class="accordion-header" id="flush-headingFive">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseFive" aria-expanded="false" aria-controls="flush-collapseFive">
+                  Como eu sei que esse curso é para mim?
+                </button>
+              </h2>
+              <div id="flush-collapseFive" class="accordion-collapse collapse" aria-labelledby="flush-headingFive" data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body">
+                  Se você se sente sem tempo para cuidar da casa, atropelada
+                  pelas funções, perdida nos momentos com a família, sempre
+                  tentando dar conta de tudo sozinha e se cansando à toa… esse
+                  curso é para você. Eu garanto: esse é o caminho para aprender
+                  a gerir seu lar de maneira leve, tranquila, organizada e
+                  prática.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h6 class="text-center pb-4 mb-0">
+        Samia Marsili © 2024 - Todos os direitos reservados
+      </h6>
+    </section>
+
+    <script defer="" src="js/app-min.js"></script>
+    <script src="js/splide.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      var splide = new Splide(".splide", {
+        type: "slide",
+        fixedWidth: 320,
+        autoplay: false,
+        pagination: false,
+        height: "fit-content",
+        arrowPath: "none",
+        classes: {
+          arrow: "splide__arrow splide-arrows",
+          pagination: "splide__pagination",
+          prev: "splide__arrow--prev",
+          next: "splide__arrow--next your-class-next",
+        },
+        breakpoints: {
+          768: {
+            perPage: 1,
+            fixedWidth: 320,
+          },
+        },
+      });
+      splide.mount();
+    </script>
+  
+
+</body></html>
